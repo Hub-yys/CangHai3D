@@ -1,0 +1,326 @@
+[
+  {
+    "id": "intro_shrine",
+    "lines": [
+      { "speaker": "", "text": "雨声。一下，一下，砸在青石板上。" },
+      { "speaker": "沈青崖", "text": "……咳咳。咳咳咳！" },
+      { "speaker": "", "text": "胸口像被人塞了一块烧红的铁。你撑着破了半边的泥像站起来，手心里全是血的锈味。" },
+      { "speaker": "沈青崖", "text": "这是……哪儿？" },
+      { "speaker": "", "text": "破庙的供桌上，斜斜插着一柄断剑。剑身半截，断口如霜。" },
+      { "speaker": "沈青崖", "text": "断水……" },
+      { "speaker": "", "text": "（按 E 拾起断水剑，然后从庙门出去。）" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "shrine_sword",
+    "lines": [
+      { "speaker": "", "text": "你握住剑柄。断剑很轻，像一截没人要的铁。" },
+      { "speaker": "沈青崖", "text": "剑断了。人还活着。" }
+    ],
+    "next": "",
+    "actions": [ "give_item:duanshui_jian:1", "set_flag:has_sword" ]
+  },
+  {
+    "id": "ahe_greet",
+    "lines": [
+      { "speaker": "阿禾", "text": "喂！你就是那个从破庙里爬出来的人吧？" },
+      { "speaker": "沈青崖", "text": "……全村都知道了？" },
+      { "speaker": "阿禾", "text": "那当然！王大爷天没亮就挨家挨户说啦——破庙里躺着个背剑的，八成是江湖上的人。" },
+      { "speaker": "阿禾", "text": "你真是大侠吗？会飞的那种？" },
+      { "speaker": "沈青崖", "text": "（看了看手里那半截断剑）……算是吧。" }
+    ],
+    "next": "ahe_tip",
+    "actions": [ "set_flag:met_ahe" ]
+  },
+  {
+    "id": "ahe_tip",
+    "lines": [
+      { "speaker": "阿禾", "text": "你要去找柳伯啦。柳伯是我们村长。" },
+      { "speaker": "阿禾", "text": "他这两天眉头皱得能夹死苍蝇，谁跟他说话都要挨骂。" },
+      { "speaker": "阿禾", "text": "还有啊，村后那片林子你别一个人去。里头有狗，还有……" },
+      { "speaker": "沈青崖", "text": "还有什么？" },
+      { "speaker": "阿禾", "text": "……娘不让我说。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "liubo_main1",
+    "lines": [
+      { "speaker": "柳伯", "text": "……你醒了。" },
+      { "speaker": "柳伯", "text": "破庙那一夜，雨大得能砸穿屋瓦。是阿禾他爹在门槛上把你抬回来的。" },
+      { "speaker": "沈青崖", "text": "多谢。救命之恩，记下了。" },
+      { "speaker": "柳伯", "text": "谢字就不必了。你若真有心——替老朽做件事。" },
+      { "speaker": "", "text": "老人从怀里取出一卷黄纸。是村中的簿子，边角都磨软了。" },
+      { "speaker": "柳伯", "text": "入秋以来，山道上不太平。货郎没了音讯，连下地的农人也被抢了去，至今一个未回。" },
+      { "speaker": "柳伯", "text": "老朽这把年纪，走不动山路。村里的后生……也没剩几个了。" },
+      { "speaker": "沈青崖", "text": "村后的林子，我去走走。" },
+      { "speaker": "柳伯", "text": "（长揖到底）梧桐村，记你这一份情。" },
+      { "speaker": "柳伯", "text": "林子东边有条土路，一直往北，走到头就是了。" }
+    ],
+    "next": "",
+    "actions": [ "accept_quest:main_1", "set_flag:main1_accepted" ]
+  },
+  {
+    "id": "liubo_progress",
+    "lines": [
+      { "speaker": "柳伯", "text": "山道上的事，可查清了？" },
+      { "speaker": "沈青崖", "text": "还没。" },
+      { "speaker": "柳伯", "text": "……当心些。那些人不像是寻常的贼。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "liubo_report",
+    "lines": [
+      { "speaker": "柳伯", "text": "回来了。" },
+      { "speaker": "沈青崖", "text": "山道上有斥候，还有路障。都清掉了。" },
+      { "speaker": "", "text": "你把从路障旁搜出的那封书信递过去。" },
+      { "speaker": "柳伯", "text": "……「今夜三更，里应外合」。" },
+      { "speaker": "", "text": "老人端着茶碗的手抖了一下。茶水晃出来，落在青石阶上。" },
+      { "speaker": "柳伯", "text": "不是寻常贼。寻常贼不会派人来踩盘子的。" },
+      { "speaker": "沈青崖", "text": "今夜他们就要来？" },
+      { "speaker": "柳伯", "text": "青崖，今夜莫要出村。你先去客栈歇着，养足精神。听见锣声——就抄家伙。" },
+      { "speaker": "柳伯", "text": "老朽这把老骨头，替你敲这面锣。" }
+    ],
+    "next": "",
+    "actions": [ "report:talk:liubo:1", "complete_quest:main_1", "accept_quest:main_2", "transition:ForestInvestigated" ]
+  },
+  {
+    "id": "liubo_rest_hint",
+    "lines": [
+      { "speaker": "柳伯", "text": "去客栈歇着吧。养足精神，夜里还要靠你。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "liubo_scroll",
+    "lines": [
+      { "speaker": "柳伯", "text": "（从人群后慢慢走出来，手里捧着一册旧书）" },
+      { "speaker": "柳伯", "text": "这是他要抢的东西。" },
+      { "speaker": "沈青崖", "text": "一册纸？" },
+      { "speaker": "柳伯", "text": "《梧桐剑谱》。梧桐村守了二十年的，从来不是这个村子，是这一册纸。" },
+      { "speaker": "柳伯", "text": "青崖，老朽教不动了。你带着它上路吧。" },
+      { "speaker": "沈青崖", "text": "柳伯，我只是个过路人。" },
+      { "speaker": "柳伯", "text": "过路人也有过路人的道。老朽只求你一件事——走到西边去，替这一册纸找个能读懂它的人。" }
+    ],
+    "next": "chapter_end",
+    "actions": [ "report:talk:liubo:1", "complete_quest:main_2" ]
+  },
+  {
+    "id": "liubo_end",
+    "lines": [
+      { "speaker": "柳伯", "text": "去吧。路上小心。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "chapter_end",
+    "lines": [
+      { "speaker": "", "text": "雨歇了。天边透出一点青白。" },
+      { "speaker": "", "text": "你背着那册《梧桐剑谱》，一步一步，走出了梧桐村。" },
+      { "speaker": "", "text": "（第一章 · 完）" }
+    ],
+    "next": "",
+    "actions": [ "transition:ChapterEnd" ]
+  },
+  {
+    "id": "night_attack",
+    "lines": [
+      { "speaker": "", "text": "夜半。雨刚停，村子静得能听见梧桐叶落地的声音。" },
+      { "speaker": "", "text": "然后——锣。" },
+      { "speaker": "小二", "text": "火！村口着火了——！" },
+      { "speaker": "阿禾", "text": "柳伯！柳伯！山上来了好多人！好多好多人！" },
+      { "speaker": "柳伯", "text": "都退到祠堂去！妇孺先走，男人抄家伙！" },
+      { "speaker": "", "text": "火把从山道上连成一条赤蛇，正顺着土路往村中央游过来。" },
+      { "speaker": "柳伯", "text": "青崖。" },
+      { "speaker": "沈青崖", "text": "我在。" },
+      { "speaker": "柳伯", "text": "这一夜，梧桐村托付你了。" }
+    ],
+    "next": "",
+    "actions": [ "transition:RaidActive" ]
+  },
+  {
+    "id": "boss_before",
+    "lines": [
+      { "speaker": "", "text": "火把把村中央的场院照得通红。一个人从火光里走出来，一手提着环首刀，一手插在腰上。" },
+      { "speaker": "独眼豹", "text": "哟——还真有人敢站出来。" },
+      { "speaker": "独眼豹", "text": "小子，你听好了。我这一只手，能撕开你半张脸；我这一只眼——能看清你哪一招是虚的。" },
+      { "speaker": "沈青崖", "text": "（拇指推开断水剑半寸）" },
+      { "speaker": "独眼豹", "text": "那把剑……" },
+      { "speaker": "", "text": "独眼豹停住了。火光在他那只独眼里跳了一下。" },
+      { "speaker": "独眼豹", "text": "剑没锋。人也瘦。可你站得住。" },
+      { "speaker": "独眼豹", "text": "——我喜欢。梧桐村的人，今夜一个不留。杀完了，把你挂到村口那棵老梧桐上晒三天。" },
+      { "speaker": "沈青崖", "text": "（他没有再说话，只是把那只断了锋的剑，横在了胸前）" }
+    ],
+    "next": "",
+    "actions": [ "spawn_boss" ]
+  },
+  {
+    "id": "boss_after",
+    "lines": [
+      { "speaker": "", "text": "环首刀落进泥水里。独眼豹跪了下来，那只独眼还睁着，却没再看你。" },
+      { "speaker": "独眼豹", "text": "咳……断水。那是……沧浪的断水……" },
+      { "speaker": "沈青崖", "text": "你说什么！" },
+      { "speaker": "独眼豹", "text": "十年前那场火……不是你家的火。" },
+      { "speaker": "沈青崖", "text": "（一把揪住他的衣领）你说清楚！" },
+      { "speaker": "独眼豹", "text": "有人在后头……拿着刀……等着收尸……" },
+      { "speaker": "独眼豹", "text": "……" },
+      { "speaker": "", "text": "他没有再说下去。血从他嘴角淌下来，一滴一滴，落在被雨泡软了的泥里。" },
+      { "speaker": "", "text": "村人都从祠堂里出来了。没有人说话，只有火把噼啪地烧。柳伯站在人群最前面，朝你深深看了一眼。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "inn_rest",
+    "lines": [
+      { "speaker": "小二", "text": "客官，里间给您留着间干净屋子。" },
+      { "speaker": "", "text": "你和衣躺下，把断水剑搁在手边。" },
+      { "speaker": "", "text": "窗外的雨声，渐渐小了……" },
+      { "speaker": "", "text": "——然后，锣声炸开。" }
+    ],
+    "next": "",
+    "actions": [ "report:interact:inn_bed:1", "transition:RaidReady" ]
+  },
+  {
+    "id": "inn_rest_hint",
+    "lines": [
+      { "speaker": "小二", "text": "客官，里间有床铺，随时可以歇息。" },
+      { "speaker": "小二", "text": "柳伯说了，今夜不太平……您可要歇足了精神。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "xiaoer_chat",
+    "lines": [
+      { "speaker": "小二", "text": "客官，打尖还是住店？" },
+      { "speaker": "小二", "text": "咱们梧桐客栈，十里八乡独一份。" },
+      { "speaker": "小二", "text": "听说了吗？山道上最近不干净……" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "yaopo_herb",
+    "lines": [
+      { "speaker": "药婆", "text": "后生，帮老身采三株止血草来，可好？" },
+      { "speaker": "药婆", "text": "就在村后山道旁，叶子背面泛红的那个。" },
+      { "speaker": "沈青崖", "text": "顺路的事。" }
+    ],
+    "next": "",
+    "actions": [ "accept_quest:side_herb" ]
+  },
+  {
+    "id": "yaopo_wait",
+    "lines": [
+      { "speaker": "药婆", "text": "止血草……在山道旁，三株。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "yaopo_done",
+    "lines": [
+      { "speaker": "药婆", "text": "哎哟，真是止血草。" },
+      { "speaker": "药婆", "text": "这两帖金疮药你拿着，路上用得着。" }
+    ],
+    "next": "",
+    "actions": [ "complete_quest:side_herb" ]
+  },
+  {
+    "id": "yaopo_after",
+    "lines": [
+      { "speaker": "药婆", "text": "后生，路上小心。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "laotie_talk",
+    "lines": [
+      { "speaker": "老铁", "text": "你就是那个会使剑的？" },
+      { "speaker": "老铁", "text": "手里那柄断剑，剑口豁了吧？山道边上的路障里，有我打的铁矿石，抢回来我给你修剑。" },
+      { "speaker": "老铁", "text": "不过——先练练手。村口那根练剑木桩，你去砍三下。" },
+      { "speaker": "沈青崖", "text": "好。" }
+    ],
+    "next": "",
+    "actions": [ "accept_quest:side_ore", "set_flag:train_started" ]
+  },
+  {
+    "id": "laotie_wait",
+    "lines": [
+      { "speaker": "老铁", "text": "矿石呢？路障那边两块。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "laotie_done",
+    "lines": [
+      { "speaker": "老铁", "text": "好铁！就是我打的那块。" },
+      { "speaker": "老铁", "text": "剑我给你重新开了口。去试试吧。" }
+    ],
+    "next": "",
+    "actions": [ "complete_quest:side_ore" ]
+  },
+  {
+    "id": "laotie_after",
+    "lines": [
+      { "speaker": "老铁", "text": "剑口开了，用着可还顺手？" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "laotie_train_hint",
+    "lines": [
+      { "speaker": "老铁", "text": "去砍三下村口那根木桩。剑势顺了，再上路。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "dummy_hit1",
+    "lines": [
+      { "speaker": "", "text": "木桩纹丝不动。" },
+      { "speaker": "沈青崖", "text": "……手生了。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "dummy_hit2",
+    "lines": [
+      { "speaker": "", "text": "第二下，断口顺着木纹咬了进去。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "dummy_done",
+    "lines": [
+      { "speaker": "", "text": "第三下。木桩应声裂成两半。" },
+      { "speaker": "老铁", "text": "行了行了，剑势顺了。" }
+    ],
+    "next": "",
+    "actions": []
+  },
+  {
+    "id": "clue_cargo",
+    "lines": [
+      { "speaker": "", "text": "路障旁的货物堆里，有带梧桐村标识的粮袋，还有一封压在箱底的信。" },
+      { "speaker": "", "text": "信上只有八个字——" },
+      { "speaker": "", "text": "「今夜三更，里应外合」。" },
+      { "speaker": "沈青崖", "text": "……夜袭？" }
+    ],
+    "next": "",
+    "actions": [ "report:interact:clue_cargo:1", "set_flag:clue_read" ]
+  }
+]

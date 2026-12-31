@@ -1,0 +1,47 @@
+[
+  {
+    "id": "duanshui_jian",
+    "name": "断水剑",
+    "type": "weapon",
+    "desc": "剑身半截，断口如霜。一柄断剑，陪你走这一夜。"
+  },
+  {
+    "id": "jine_yao",
+    "name": "金疮药",
+    "type": "consumable",
+    "desc": "外伤药，敷之止血。按 R 使用，回复 35 点气血。",
+    "heal_hp": 35
+  },
+  {
+    "id": "huichun_dan",
+    "name": "回春丹",
+    "type": "consumable",
+    "desc": "药庐秘制的丹丸，回复 70 点气血。",
+    "heal_hp": 70
+  },
+  {
+    "id": "neili_wan",
+    "name": "内力丸",
+    "type": "consumable",
+    "desc": "服之丹田生暖，回复 30 点内力。",
+    "heal_mp": 30
+  },
+  {
+    "id": "zhixuecao",
+    "name": "止血草",
+    "type": "material",
+    "desc": "山道旁常见的草药，叶背泛红。药婆的委托要三株。"
+  },
+  {
+    "id": "tiekuangshi",
+    "name": "铁矿石",
+    "type": "material",
+    "desc": "路障货物里翻出的铁矿石，老铁要两块。"
+  },
+  {
+    "id": "wutong_jianpu",
+    "name": "梧桐剑谱",
+    "type": "quest",
+    "desc": "柳伯托付的旧书，梧桐村守了二十年的东西。"
+  }
+]

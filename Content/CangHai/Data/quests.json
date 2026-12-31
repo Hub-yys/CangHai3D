@@ -1,0 +1,68 @@
+[
+  {
+    "id": "main_1",
+    "name": "村中异事",
+    "type": "main",
+    "desc": "柳伯说，入秋以来山道上便不太平。去村后山道看看，查清是什么人在这条路上作祟。",
+    "objectives": [
+      { "kind": "reach", "target": "forest_entry", "desc": "前往村后山道" },
+      { "kind": "kill", "target": "shanzei_zhencha", "count": 1, "desc": "击退山道上的山贼斥候" },
+      { "kind": "kill", "target": "shanzei_louluo", "count": 2, "desc": "击退路障处的山贼" },
+      { "kind": "interact", "target": "clue_cargo", "desc": "调查路障处的货物，查明夜袭计划" }
+    ],
+    "reward_silver": 80,
+    "rewards": {
+      "items": [
+        { "id": "jine_yao", "count": 2 }
+      ]
+    }
+  },
+  {
+    "id": "main_2",
+    "name": "夜袭·梧桐村",
+    "type": "main",
+    "desc": "柳伯让你在客栈歇息，养足精神。今夜，有人要来。",
+    "objectives": [
+      { "kind": "interact", "target": "inn_bed", "desc": "在客栈休息，等待入夜" },
+      { "kind": "kill", "target": "shanzei_louluo", "count": 2, "desc": "击退村口的山贼喽啰" },
+      { "kind": "kill", "target": "shanzei_toumu", "count": 1, "desc": "在梧桐广场击败独眼豹" },
+      { "kind": "talk", "target": "liubo", "count": 1, "desc": "与柳伯告别" }
+    ],
+    "reward_silver": 120,
+    "rewards": {
+      "items": [
+        { "id": "wutong_jianpu", "count": 1 }
+      ]
+    }
+  },
+  {
+    "id": "side_herb",
+    "name": "药庐的委托",
+    "type": "side",
+    "desc": "药婆托你在村后山道旁采三株止血草。",
+    "objectives": [
+      { "kind": "collect", "target": "zhixuecao", "count": 3, "desc": "采 止血草" }
+    ],
+    "reward_silver": 40,
+    "rewards": {
+      "items": [
+        { "id": "jine_yao", "count": 2 }
+      ]
+    }
+  },
+  {
+    "id": "side_ore",
+    "name": "铁匠的矿石",
+    "type": "side",
+    "desc": "老铁说，路障的货物里有他打的铁矿石，帮他取回两块。",
+    "objectives": [
+      { "kind": "collect", "target": "tiekuangshi", "count": 2, "desc": "拾取 铁矿石" }
+    ],
+    "reward_silver": 40,
+    "rewards": {
+      "items": [
+        { "id": "huichun_dan", "count": 1 }
+      ]
+    }
+  }
+]

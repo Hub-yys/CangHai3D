@@ -1,0 +1,36 @@
+[
+  {
+    "id": "shanzei_zhencha",
+    "name": "山贼斥候",
+    "hp": 70,
+    "damage": 12,
+    "windup": 0.65,
+    "active": 0.15,
+    "recover": 0.8,
+    "attack_range": 240,
+    "move_speed": 270
+  },
+  {
+    "id": "shanzei_louluo",
+    "name": "山贼喽啰",
+    "hp": 58,
+    "damage": 10,
+    "windup": 0.65,
+    "active": 0.15,
+    "recover": 0.8,
+    "attack_range": 235,
+    "move_speed": 270
+  },
+  {
+    "id": "shanzei_toumu",
+    "name": "独眼豹",
+    "hp": 260,
+    "damage": 15,
+    "windup": 0.8,
+    "active": 0.15,
+    "recover": 0.9,
+    "attack_range": 255,
+    "move_speed": 250,
+    "boss": true
+  }
+]

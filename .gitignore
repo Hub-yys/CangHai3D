@@ -1,0 +1,28 @@
+# UE generated / local
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+*.sln
+*.code-workspace
+.vs/
+.vscode/
+.idea/
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.pdb
+*.log
+*.tmp
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 系统字体不随仓库分发（版权）。首次运行前从 C:\Windows\Fonts 复制 simhei.ttf 到 Content/Fonts/
+Content/Fonts/*.ttf
+Content/Fonts/*.otf
+Content/Fonts/*.ttc
